@@ -1,0 +1,46 @@
+[project]
+name = "ioai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "catboost>=1.2.10",
+    "datasets>=5.1.0",
+    "evaluate>=0.4.6",
+    "gensim>=4.4.0",
+    "ipykernel>=7.4.0",
+    "joblib>=1.6.0",
+    "jupyterlab>=4.6.4",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "networkx>=3.7",
+    "nltk>=3.10.3",
+    "numpy>=2.5.4",
+    "opencv-python>=5.0.0.93",
+    "pandas>=3.0.6",
+    "pillow>=12.3.0",
+    "plotly>=7.1.0",
+    "pytest>=9.1.1",
+    "pytorch-lightning>=2.6.6",
+    "scikit-image>=0.26.0",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "spacy>=3.8.16",
+    "sympy>=1.14.0",
+    "tensorboard>=2.21.0",
+    "torch>=2.14.1",
+    "torchaudio>=2.11.0",
+    "torchvision>=0.29.1",
+    "tqdm>=4.70.1",
+    "transformers>=5.20.0",
+    "xgboost>=3.4.1",
+]
+
+[project.scripts]
+ioai = "ioai:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
