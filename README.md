@@ -11,7 +11,7 @@
 | Frequency | 1 Challenge / Day |
 | Daily Target | 2–3 Hours |
 | Primary Focus | Practical AI/ML Implementation |
-| Competition Goal | IOAI 2027 |
+| Competition Goal | AI Olympaid |
 | Learning Approach | Independent Implementation + Evaluation |
 
 ## 📚 Learning Roadmap
@@ -23,7 +23,7 @@
 | 03 | PyTorch, Neural Networks & Training Loops |
 | 04 | CNNs, Computer Vision & Image Classification |
 | 05 | NLP, Embeddings, Transformers & Audio |
-| 06 | Mixed IOAI-Style Problems Under Time Constraints |
+| 06 | Mixed Olympiad-Style Problems Under Time Constraints |
 
 ## ⚙️ Challenge Workflow
 
